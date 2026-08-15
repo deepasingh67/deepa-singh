@@ -88,7 +88,3 @@ I’m currently interested in opportunities related to:
 
 ✨ **Let’s connect, learn, and turn data into better business decisions — one dataset at a time.** 
  
-
----
-
-✨ Let’s connect, learn, and grow together — one dataset at a time!  
